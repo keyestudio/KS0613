@@ -7,3 +7,7 @@ Whether you are new to electronics projects or already have some experience, thi
 Every project in the kit has been carefully arranged so that you can clearly understand its goals, circuit connections, programming methods, and code, and each includes practical applications and answers to common questions, providing a complete learning experience. Start your first project with the Arduino Uno R3 now.
 
 In addition, if you have any difficulties or questions about this tutorial or kit, please feel free to contact us.
+
+# Code Download
+
+Click [here to download the codes of the tutorials](./Code.7z).

@@ -1,7 +1,7 @@
 
 .. toctree::
-   :maxdepth: 5
-   :caption: KS0613 Keyestudio Uno R3 Kit
+   :maxdepth: 2
+   :caption: KS0613 Keyestudio 37-in-1 Sensor Kit
 
 
    KS0613/Introduction

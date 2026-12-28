@@ -1,6 +1,4 @@
-# 37-in-1 Sensor Kit v3.0
-
-## Component List
+# Component List
 
 This manual is for the Arduino Uno R3 version. The table below lists the kit’s 37 sensors and modules, as well as the three items used in every lesson: the controller board, jumper wires, and USB Type-B cable. The same set of modules can also be used with ESP32 PLUS, micro:bit, and Foxbit, but the wiring and pins must be matched to the selected board separately.
 

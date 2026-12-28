@@ -1,9 +1,0 @@
-1. Software Tutorials
-=====================
-
-
-.. toctree::
-   :maxdepth: 1
-
-   1.1 Arduino IDE Installation Guide
-   1.2 CP2102 Driver Installation
