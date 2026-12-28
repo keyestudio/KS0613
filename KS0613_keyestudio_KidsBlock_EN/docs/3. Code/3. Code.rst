@@ -1,0 +1,11 @@
+3. Code
+=======
+
+This chapter provides the KidsBlock block-based programs (`.sb3`) that accompany
+the tutorials. You can open, modify, and upload them directly in KidsBlock.
+
+Each project program is located in its corresponding directory:
+
+.. code-block:: text
+
+   p01_white_led/p01_white_led.sb3 through p49_bt_actuator_control/p49_bt_actuator_control.sb3
