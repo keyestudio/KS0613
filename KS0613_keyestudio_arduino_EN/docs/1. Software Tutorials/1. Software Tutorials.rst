@@ -1,0 +1,10 @@
+1. Software Tutorials
+=====================
+
+This chapter includes tutorials for installing the Arduino IDE for Arduino Uno R3, installing the CP2102 / Mac VCP drivers, and the accompanying driver archive.
+
+.. toctree::
+   :maxdepth: 1
+
+   1.1 Arduino IDE Installation Guide
+   1.2 CP2102 Driver Installation

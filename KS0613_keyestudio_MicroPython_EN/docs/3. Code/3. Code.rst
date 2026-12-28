@@ -1,0 +1,22 @@
+3. Code
+================
+
+This chapter provides the MicroPython programs that accompany the tutorials. The 49 project programs are stored in `All code/code/`, while the 3 driver libraries and the startup script `boot.py` are stored in `All code/lib/`. ESP32 firmware is also included.
+
+.. toctree::
+   :maxdepth: 1
+
+   3.1 Code guide
+
+
+Project programs (49):
+
+   All code/code/p01_white_led.py – All code/code/p49_bt_actuator_control.py
+
+Onboard driver libraries and startup scripts:
+
+   All code/lib/ble_uart.py, All code/lib/ssd1306.py, All code/lib/tm1650.py, All code/lib/boot.py
+
+Firmware:
+
+   Firmware/ESP32_GENERIC-20260824-v1.29.0.bin

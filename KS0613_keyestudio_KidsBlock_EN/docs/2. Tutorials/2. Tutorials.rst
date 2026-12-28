@@ -1,0 +1,58 @@
+2. Tutorials
+============
+
+This chapter contains complete tutorials for 49 projects, arranged by project
+number from basic modules to integrated projects.
+
+.. toctree::
+   :maxdepth: 1
+
+   Project01_White_LED_Module
+   Project02_RGB_LED_Module
+   Project03_Traffic_Light_Module
+   Project04_6812_RGB_Module
+   Project05_Active_Buzzer_Module
+   Project06_Passive_Buzzer_Module
+   Project07_Button_Module
+   Project08_Capacitive_Touch_Module
+   Project09_4_Digit_Display_Module
+   Project10_OLED_Display_Module
+   Project11_Rotary_Potentiometer_Module
+   Project12_Rotary_Encoder_Module
+   Project13_Joystick_Module
+   Project14_IR_Receiver_Module
+   Project15_Photoresistor_Module
+   Project16_Sound_Sensor
+   Project17_Flame_Sensor
+   Project18_Temperature_and_Humidity_Sensor
+   Project19_LM35_Temperature_Sensor
+   Project20_Soil_Moisture_Sensor
+   Project21_Water_Level_Sensor
+   Project22_Steam_Sensor
+   Project23_Voltage_Detection_Module
+   Project24_Ultrasonic_Sensor
+   Project25_Obstacle_Avoidance_Sensor
+   Project26_Line_Tracking_Sensor
+   Project27_Vibration_Motor_Module
+   Project28_130_Motor_Module
+   Project29_9g_Servo
+   Project30_Relay_Module
+   Project31_PIR_Motion_Sensor
+   Project32_Photo_Interrupter_Sensor
+   Project33_Hall_Sensor
+   Project34_Reed_Switch_Module
+   Project35_Tilt_Sensor
+   Project36_Knock_Sensor
+   Project37_Ceramic_Vibration_Sensor
+   Project38_Clap_Activated_Music_Box
+   Project39_Smart_Fire_Extinguishing_Fan
+   Project40_Encoder_Controlled_Robotic_Arm
+   Project41_Joystick_Magic_Wand
+   Project42_Smart_Traffic_Lights
+   Project43_Parking_Sensor
+   Project44_Rain_Detector
+   Project45_Mini_Weather_Station
+   Project46_WiFi_Light_and_Distance_Meter
+   Project47_WiFi_Remote_Controlled_Light_and_Motor
+   Project48_Bluetooth_Flame_and_Light_Data
+   Project49_Bluetooth_Servo_and_Vibration_Motor_Control

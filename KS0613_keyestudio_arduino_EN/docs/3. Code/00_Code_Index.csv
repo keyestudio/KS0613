@@ -1,0 +1,46 @@
+﻿﻿﻿No.,Project,File,Lines,Library
+1,White LED Module,p01_white_led\p01_white_led.ino,22,None
+2,RGB Module,p02_rgb_led\p02_rgb_led.ino,48,None
+3,Traffic Light Module,p03_traffic_light\p03_traffic_light.ino,34,None
+4,6812 RGB Module,p04_ws2812\p04_ws2812.ino,62,Adafruit_NeoPixel.h
+5,Active Buzzer Module,p05_active_buzzer\p05_active_buzzer.ino,28,None
+6,Passive Buzzer Module,p06_passive_buzzer\p06_passive_buzzer.ino,33,None
+7,Button Module,p07_button\p07_button.ino,33,None
+8,Touch Sensor Module,p08_touch_sensor\p08_touch_sensor.ino,34,None
+9,4-Digit Display Module,p09_tm1650\p09_tm1650.ino,31,Wire.h, TM1650.h
+10,OLED Display Module,p10_oled\p10_oled.ino,65,Wire.h, Adafruit_GFX.h, Adafruit_SSD1306.h
+11,Rotary Potentiometer Module,p11_potentiometer\p11_potentiometer.ino,30,None
+12,Rotary Encoder Module,p12_rotary_encoder\p12_rotary_encoder.ino,53,None
+13,Joystick Module,p13_joystick\p13_joystick.ino,39,None
+14,IR Receiver Module,p14_ir_receiver\p14_ir_receiver.ino,40,None
+15,Photoresistor Module,p15_photoresistor\p15_photoresistor.ino,29,None
+16,Sound Sensor,p16_sound_sensor\p16_sound_sensor.ino,33,None
+17,Flame Sensor,p17_flame_sensor\p17_flame_sensor.ino,27,None
+18,Temperature and Humidity Sensor,p18_dht11\p18_dht11.ino,73,None
+19,LM35 Temperature Sensor,p19_lm35\p19_lm35.ino,38,None
+20,Soil Moisture Sensor,p20_soil_moisture\p20_soil_moisture.ino,26,None
+21,Water Level Sensor,p21_water_level\p21_water_level.ino,32,None
+22,Steam Sensor,p22_steam_sensor\p22_steam_sensor.ino,37,None
+23,Voltage Sensor Module,p23_voltage_sensor\p23_voltage_sensor.ino,36,None
+24,Ultrasonic Sensor,p24_ultrasonic\p24_ultrasonic.ino,49,None
+25,Obstacle Avoidance Sensor,p25_obstacle_avoid\p25_obstacle_avoid.ino,31,None
+26,Line Tracking Sensor,p26_line_tracking\p26_line_tracking.ino,27,None
+27,Vibration Motor Module,p27_vibration_motor\p27_vibration_motor.ino,23,None
+28,130 Motor Module,p28_motor_130\p28_motor_130.ino,34,None
+29,9Gservo,p29_servo_9g\p29_servo_9g.ino,37,Servo.h
+30,Relay Module,p30_relay\p30_relay.ino,27,None
+31,PIR Motion Sensor,p31_pir\p31_pir.ino,41,None
+32,Photo-interrupter Sensor,p32_photo_interrupter\p32_photo_interrupter.ino,29,None
+33,Hall Sensor,p33_hall_sensor\p33_hall_sensor.ino,30,None
+34,Reed Switch Module,p34_reed_switch\p34_reed_switch.ino,34,None
+35,Tilt Sensor,p35_tilt_sensor\p35_tilt_sensor.ino,30,None
+36,Knock Sensor,p36_knock_sensor\p36_knock_sensor.ino,54,None
+37,Ceramic Vibration Sensor,p37_ceramic_vibration\p37_ceramic_vibration.ino,43,None
+38,Clap Music Box,p38_clap_music_box\p38_clap_music_box.ino,96,Adafruit_NeoPixel.h
+39,Smart Fire-extinguish Fan,p39_fire_fan\p39_fire_fan.ino,51,None
+40,Encoder Robotic Arm,p40_encoder_arm\p40_encoder_arm.ino,93,TM1650.h, Servo.h
+41,Joystick Magic Wand,p41_joystick_wand\p41_joystick_wand.ino,84,Adafruit_NeoPixel.h
+42,Smart Traffic Light,p42_smart_traffic\p42_smart_traffic.ino,88,Wire.h, TM1650.h
+43,Parking Sensor,p43_parking_sensor\p43_parking_sensor.ino,63,Wire.h, TM1650.h
+44,Rain Detector,p44_fire_alarm\p44_fire_alarm.ino,38,None
+45,Weather Station,p45_weather_station\p45_weather_station.ino,139,Wire.h, Adafruit_GFX.h, Adafruit_SSD1306.h

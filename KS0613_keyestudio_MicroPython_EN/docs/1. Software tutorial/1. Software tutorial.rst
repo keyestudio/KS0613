@@ -1,0 +1,9 @@
+1. Software tutorial
+====================
+
+This chapter contains tutorials on using the MicroPython development environment and Thonny IDE.
+
+.. toctree::
+   :maxdepth: 1
+
+   1.1 MicroPython tutorial
